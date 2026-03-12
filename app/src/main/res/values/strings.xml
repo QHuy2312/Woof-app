@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Woof</string>
+
+    <!-- Dog Names -->
+    <string name="dog_name_1">Koda</string>
+    <string name="dog_name_2">Lola</string>
+    <string name="dog_name_3">Frankie</string>
+    <string name="dog_name_4">Nox</string>
+    <string name="dog_name_5">Faye</string>
+    <string name="dog_name_6">Bella</string>
+
+    <!-- Dog Descriptions -->
+    <string name="dog_description_1">Koda loves to play fetch and go on long hikes through the forest. A loyal companion who never leaves your side.</string>
+    <string name="dog_description_2">Lola is a friendly golden retriever who enjoys swimming in the lake and cuddling on the couch after a long day.</string>
+    <string name="dog_description_3">Frankie is an energetic pup who loves chasing squirrels in the park and doing tricks for treats.</string>
+    <string name="dog_description_4">Nox is a calm and gentle dog who prefers quiet evenings by the fireplace and slow walks in the neighborhood.</string>
+    <string name="dog_description_5">Faye is a playful beagle mix who loves sniffing every flower in the garden and playing with her favorite squeaky toy.</string>
+    <string name="dog_description_6">Bella is an adventurous husky who loves running in the snow and howling at the moon on clear nights.</string>
+
+    <!-- Other strings -->
+    <string name="years_old">%d years old</string>
+    <string name="about">About</string>
+    <string name="expand">Expand</string>
+    <string name="dog_photo">Dog Photo</string>
+</resources>
